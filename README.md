@@ -1,8 +1,8 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<!-- Animated Header -->
+<!-- Animated Header -->
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Yash%20Thakare&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Yash%20Thakare\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Full%20Stack%20Developer%20%7C%20Problem%20Solver\&descAlignY=55\&descSize=18)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Yash%20Thakare&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" width="100%" />
 
 # Hey there! I'm Yash 👋
 
@@ -10,7 +10,10 @@
 
 *Building projects, exploring technologies, and turning ideas into working software.*
 
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Yashthakare65-181717?style=for-the-badge&logo=github)](https://github.com/Yashthakare65)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yash44thakare/)
+
+</div>
 
 ---
 
@@ -27,61 +30,51 @@
 
 ## ⚡ Tech Stack & Tools
 
-### Languages
+### 💻 Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=java,python,c,js,ts](https://skillicons.dev/icons?i=java,python,c,js,ts)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,ts" alt="Languages" />
+</p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" alt="Frontend technologies" />
+</p>
 
-### Backend Development & Databases
+### ⚙️ Backend Development & Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,prisma](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,prisma)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,prisma" alt="Backend technologies and databases" />
+</p>
 
-### Tools & Platforms
+### 🛠️ Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,aws,vercel](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,aws,vercel)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,aws,vercel" alt="Developer tools" />
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Yashthakare65&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Yashthakare65\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Yashthakare65&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yashthakare65&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashthakare65\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashthakare65&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
-\</div>
+</div>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://streak-stats.demolab.com?user=Yashthakare65&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yashthakare65\&theme=tokyonight\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=Yashthakare65&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-\</div>
-
----
-
-## 🐍 Contribution Activity
-
-\<div align="center">
-
-\<!-- Requires a GitHub Actions workflow to generate the contribution snake SVG. -->
-
-\<img src="[https://raw.githubusercontent.com/Yashthakare65/Yashthakare65/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Yashthakare65/Yashthakare65/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
-
-\</div>
+</div>
 
 ---
 
@@ -96,12 +89,12 @@
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💬 Let's Build Something Great Together!
 
 *Code. Learn. Build. Repeat.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
 
-\</div>
+</div>
