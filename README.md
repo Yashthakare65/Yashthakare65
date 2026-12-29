@@ -33,36 +33,52 @@
 ### 💻 Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,js,ts" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,js" alt="Languages" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" alt="Frontend technologies" />
 </p>
 
 ### ⚙️ Backend Development & Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,prisma" alt="Backend technologies and databases" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend technologies and databases" />
 </p>
 
 ### 🛠️ Tools & Platforms
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,aws,vercel" alt="Developer tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" alt="Developer tools" />
 </p>
 
 ---
+
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Yashthakare65&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="180"
+src="https://github-stats-extended.vercel.app/api?username=Yashthakare65&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+alt="GitHub statistics" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashthakare65&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+<img height="180"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yashthakare65&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+alt="Most used languages" />
+
+</div>
+
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Yashthakare65/Yashthakare65/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
