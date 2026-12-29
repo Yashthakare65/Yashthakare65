@@ -60,71 +60,59 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Developer%20Environment-1e293b?style=for-the-badge&logo=windowsterminal&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/~/developer--profile-0F172A?style=for-the-badge&logo=windowsterminal&logoColor=38BDF8" />
 
 </div>
 
 ```bash
-┌──(yash㉿developer)-[~]
-└─$ whoami
+yash@developer:~$ whoami
 
-  Yash Thakare
-  Full Stack Developer | Backend Enthusiast
+Yash Thakare
+Full Stack Developer | Backend Enthusiast
 
-┌──(yash㉿developer)-[~]
-└─$ education
+yash@developer:~$ tech-stack
 
-  B.E. Computer Science Engineering
-  2023 - 2027
+Java • JavaScript • Python
+React • Node.js • Express
+MongoDB • MySQL
 
-┌──(yash㉿developer)-[~]
-└─$ tech-stack
+yash@developer:~$ currently_learning
 
-  Java, JavaScript, Python
-  React, Node.js, Express
-  MongoDB, MySQL
+Backend Engineering • TypeScript
+Next.js • DevOps • AI/ML
 
-┌──(yash㉿developer)-[~]
-└─$ currently_learning
+yash@developer:~$ mission
 
-  Backend Engineering
-  TypeScript, Next.js
-  DevOps, AI/ML
+Build meaningful software.
+Learn something every day.
+Become a better engineer.
 
-┌──(yash㉿developer)-[~]
-└─$ mission
-
-  Build meaningful software.
-  Learn something every day.
-  Become a better engineer.
-
-┌──(yash㉿developer)-[~]
-└─$ _
+yash@developer:~$ _
 ```
-
 ---
 
 ## 🧭 My Developer Journey
 
 <div align="center">
 
-*Every stage adds something new. The journey is still in progress.*
+*From writing my first lines of code to building complete applications.*
 
 </div>
 
-| Stage | Technologies & Focus | Status |
-|---|---|---|
-| 🌐 Web Foundations | HTML, CSS, JavaScript | Building foundation |
-| 🎨 Frontend Development | React, Tailwind CSS, Bootstrap | Practiced |
-| ⚙️ Backend Development | Node.js, Express, REST APIs | Practiced & improving |
-| 🗄️ Database Engineering | MongoDB, MySQL | Learning & implementing |
-| 🧪 Advanced Development | TypeScript, Next.js, Testing | Exploring |
-| 🚀 DevOps & Cloud | Linux, Docker, AWS, CI/CD | Exploring |
-| 🤖 AI & Machine Learning | Python, ML, NLP, Generative AI | Learning |
+| 🚀 Domain | 🛠️ Technologies | 📍 Progress |
+|:---|:---|:---|
+| **Frontend** | HTML, CSS, JavaScript, React | Practiced |
+| **Backend** | Node.js, Express, REST APIs | Improving |
+| **Databases** | MongoDB, MySQL | Implementing |
+| **Advanced Development** | TypeScript, Next.js, Testing | Exploring |
+| **DevOps & Cloud** | Linux, Docker, AWS, CI/CD | Exploring |
+| **AI & Machine Learning** | Python, ML, NLP, Generative AI | Learning |
 
 <div align="center">
 
-**The goal isn't just to learn technologies — it's to understand how to build reliable software with them.**
+### 🎯 The Journey Continues
+
+*Not just learning technologies, but understanding how to engineer reliable software.*
 
 </div>
 
