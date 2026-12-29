@@ -56,6 +56,16 @@
 
 ---
 
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Yashthakare65/Yashthakare65/main/assets/contribution-skyline.svg"
+    alt="Cyberpunk 3D GitHub contribution skyline"
+    width="100%"
+  />
+</div>
+
+---
+
 ## 🐍 Contribution Activity
 
 <div align="center">
