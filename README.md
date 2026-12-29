@@ -59,83 +59,37 @@
 ## 🖥️ Developer Terminal
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-0D9488?style=for-the-badge&logo=linux&logoColor=white" />
-<img src="https://img.shields.io/badge/USER-YASH-164E63?style=for-the-badge" />
-<img src="https://img.shields.io/badge/STATUS-LEARNING-2563EB?style=for-the-badge" />
-
+  <img src="https://img.shields.io/badge/●_SYSTEM_ONLINE-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/USER-YASH-164E63?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MODE-DEVELOPER-2563EB?style=for-the-badge" />
 </div>
 
-<table>
-<tr>
-<td>
-
-**<code>yash@developer:~$ whoami</code>**
-
-</td>
-</tr>
-<tr>
-<td>
-
-```text
-Yash Thakare
-Full Stack Developer
-Backend Engineering Enthusiast
+```bash
+┌──────────────────────────────────────────────────────────────┐
+│  YASH@DEVELOPER                                      ONLINE   │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  $ whoami                                                     │
+│  Yash Thakare                                                 │
+│  Full Stack Developer | Backend Enthusiast                    │
+│                                                              │
+│  $ tech --list                                                │
+│  Java  JavaScript  Python  React  Node.js  Express            │
+│  MongoDB  MySQL                                               │
+│                                                              │
+│  $ learning --current                                         │
+│  Backend Engineering | TypeScript | Next.js                   │
+│  DevOps | AI/ML                                               │
+│                                                              │
+│  $ mission                                                    │
+│  Build meaningful software.                                   │
+│  Learn something every day.                                   │
+│  Become a better engineer.                                    │
+│                                                              │
+│  $ _                                                          │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
 ```
-
-</td>
-</tr>
-<tr>
-<td>
-
-**<code>yash@developer:~$ stack --list</code>**
-
-</td>
-</tr>
-<tr>
-<td>
-
-<img src="https://skillicons.dev/icons?i=java,js,python,react,nodejs,express,mongodb,mysql" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-**<code>yash@developer:~$ currently-learning</code>**
-
-</td>
-</tr>
-<tr>
-<td>
-
-`Backend Engineering` · `TypeScript` · `Next.js` · `DevOps` · `AI/ML`
-
-</td>
-</tr>
-<tr>
-<td>
-
-**<code>yash@developer:~$ cat mission.txt</code>**
-
-</td>
-</tr>
-<tr>
-<td>
-
-> Build meaningful software.  
-> Learn something every day.  
-> Become a better engineer.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/TERMINAL-SESSION%20ENDED-1E293B?style=flat-square&logo=windowsterminal&logoColor=38BDF8" />
-
-</div>
 
 ---
 
@@ -143,116 +97,60 @@ Backend Engineering Enthusiast
 
 <div align="center">
 
-*An evolving journey from web development to software engineering.*
+*My journey from web development towards software engineering.*
 
 </div>
 
-<table>
-<tr>
-<td width="50%">
-
-### 🌐 Web Foundations
-
-HTML · CSS · JavaScript
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://img.shields.io/badge/FOUNDATION-ESTABLISHED-0D9488?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 🎨 Frontend Development
-
-React · Tailwind CSS · Bootstrap
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/PRACTICED-2563EB?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### ⚙️ Backend Engineering
-
-Node.js · Express · REST APIs
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/IMPROVING-2563EB?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 🗄️ Database Engineering
-
-MongoDB · MySQL
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/IMPLEMENTING-0D9488?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 🚀 Advanced Development
-
-TypeScript · Next.js · Testing
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/EXPLORING-7C3AED?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### ☁️ DevOps & Cloud
-
-Linux · Docker · AWS · CI/CD
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/EXPLORING-7C3AED?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 🤖 AI & Machine Learning
-
-Python · ML · NLP · Generative AI
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/LEARNING-D97706?style=flat-square" />
-
-</td>
-</tr>
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="35%">Development Area</th>
+      <th align="left" width="45%">Technologies</th>
+      <th align="center" width="20%">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🌐 Web Foundations</td>
+      <td>HTML, CSS, JavaScript</td>
+      <td align="center">✅ Practiced</td>
+    </tr>
+    <tr>
+      <td>🎨 Frontend</td>
+      <td>React, Tailwind CSS, Bootstrap</td>
+      <td align="center">✅ Practiced</td>
+    </tr>
+    <tr>
+      <td>⚙️ Backend</td>
+      <td>Node.js, Express, REST APIs</td>
+      <td align="center">🔄 Improving</td>
+    </tr>
+    <tr>
+      <td>🗄️ Databases</td>
+      <td>MongoDB, MySQL</td>
+      <td align="center">🔄 Implementing</td>
+    </tr>
+    <tr>
+      <td>🚀 Advanced Development</td>
+      <td>TypeScript, Next.js, Testing</td>
+      <td align="center">📚 Exploring</td>
+    </tr>
+    <tr>
+      <td>☁️ DevOps & Cloud</td>
+      <td>Linux, Docker, AWS, CI/CD</td>
+      <td align="center">📚 Exploring</td>
+    </tr>
+    <tr>
+      <td>🤖 AI & Machine Learning</td>
+      <td>Python, ML, NLP, Generative AI</td>
+      <td align="center">📚 Learning</td>
+    </tr>
+  </tbody>
 </table>
 
 <div align="center">
 
-### The Journey Continues 🚀
-
-*Learning isn't about collecting technologies. It's about understanding how to build better software.*
+**The journey continues. One concept, one project, and one improvement at a time.**
 
 </div>
 
